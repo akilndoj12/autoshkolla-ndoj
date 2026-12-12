@@ -168,6 +168,19 @@
     return c ? { id, title: c.title, short: c.title } : null;
   }
 
+  /* Videot pa leksion (p.sh. “Si funksionon provimi”) dhe numri i videove të publikuara */
+  function introVideo() {
+    if (!window.Book) return '';
+    const all = Book.videos(), live = all.filter((v) => v.youtube);
+    if (!live.length) return '';
+    const extra = live.filter((v) => !(v.sections || []).length);
+    return `<div class="card lesson-video mt-2">
+      <p class="mb-0"><strong>▶ Video mësimore:</strong> ${live.length} nga ${all.length} të publikuara. Leksionet me video kanë shenjën <span class="video-mark">▶</span>.
+      ${Book.playlist() ? ` <a href="${esc(Book.playlist())}" target="_blank" rel="noopener">Shiko listën në YouTube →</a>` : ''}</p>
+      ${extra.map((v) => `<div class="lv-item mt-2"><p class="lv-title"><span class="lv-nr">Video ${v.nr}</span> ${esc(v.title)}</p>${videoBlock(v.youtube)}</div>`).join('')}
+    </div>`;
+  }
+
   function lessons() {
     const p = Store.myProgress();
     const chs = Store.chapters();
@@ -177,6 +190,7 @@
       <h1>Leksionet</h1>
       <p>Mësimi ndjek <strong>Programin e Përgatitjes Teorike të DPSHTRR</strong> (libri zyrtar i teorisë për kategoritë A1, A2, A, B1, B dhe BE): ${temat.length} tema me shpjegime dhe figura. Pas çdo leksioni ka lidhje për testin përkatës.</p>
       ${guestNotice()}
+      ${introVideo()}
     </div>
     <div class="container section-sm">
       ${temat.map((t) => `
@@ -184,7 +198,7 @@
           <div class="tema-head"><span class="tema-num">${t.num}</span><h2 class="mb-0">${esc(t.title)}</h2></div>
           <ol class="tema-sections">
             ${t.sections.map((s) => { const rid = Book.routeId(s.id); return `
-              <li><a href="#/leksione/${rid}"><span class="sid">${esc(s.id)}</span><span>${esc(s.title)}</span>${p && p.lessons[rid] ? '<span class="done-mark">✓</span>' : ''}</a></li>`; }).join('')}
+              <li><a href="#/leksione/${rid}"><span class="sid">${esc(s.id)}</span><span>${esc(s.title)}</span>${Book.hasVideo(s.id) ? '<span class="video-mark" title="Ka video">▶</span>' : ''}${p && p.lessons[rid] ? '<span class="done-mark">✓</span>' : ''}</a></li>`; }).join('')}
           </ol>
         </div>`).join('')}
 
@@ -224,6 +238,20 @@
     return html;
   }
 
+  /* Videot e leksionit nga assets/book/videos.json */
+  function bookVideos(sid) {
+    const vs = Book.videosFor(sid);
+    if (!vs.length) return '';
+    const live = vs.filter((v) => v.youtube), soon = vs.filter((v) => !v.youtube);
+    return `<section class="lesson-video">
+      <h3>▶ ${vs.length > 1 ? `Videot e leksionit (${vs.length} pjesë)` : 'Video e leksionit'}</h3>
+      ${live.map((v) => `<div class="lv-item"><p class="lv-title"><span class="lv-nr">Video ${v.nr}</span> ${esc(v.title)}</p>${videoBlock(v.youtube)}</div>`).join('')}
+      ${soon.length ? `<div class="lv-soon"><strong>${live.length ? 'Së shpejti:' : (soon.length > 1 ? 'Videot për këtë leksion do të publikohen së shpejti:' : 'Video për këtë leksion do të publikohet së shpejti:')}</strong>
+        <ul>${soon.map((v) => `<li><span class="lv-nr">Video ${v.nr}</span> ${esc(v.title)}</li>`).join('')}</ul></div>` : ''}
+      ${Book.playlist() ? `<p class="small mb-0"><a href="${esc(Book.playlist())}" target="_blank" rel="noopener">Të gjitha videot në YouTube →</a></p>` : ''}
+    </section>`;
+  }
+
   function bookLesson(rid) {
     const sid = Book.fromRoute(rid);
     const s = Book.section(sid);
@@ -247,6 +275,7 @@
         <article class="card lesson-body book-body">
           <span class="badge badge-blue">Tema ${s.tema.num} · ${esc(s.tema.title)}</span>
           <h2 class="mt-1">${esc(s.id)} ${esc(s.title)}</h2>
+          ${bookVideos(sid)}
           ${bookBlocks(s.blocks)}
 
           <section class="lesson-section practice-box">

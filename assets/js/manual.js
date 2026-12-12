@@ -87,8 +87,18 @@
         data = await r.json();
       } catch (e) { console.warn('Libri nuk u ngarkua', e); return null; }
       data.temat.forEach((t) => t.sections.forEach((s) => { s.tema = t; byId[s.id] = s; order.push(s.id); }));
+      // Videot e leksioneve (assets/book/videos.json) – nuk e ndalojnë faqen nëse mungojnë
+      try {
+        const rv = await fetch('assets/book/videos.json', { cache: 'no-cache' });
+        if (rv.ok) { const v = await rv.json(); videos = v.videos || []; playlist = v.playlist || ''; }
+      } catch (e) { console.warn('Lista e videove nuk u ngarkua', e); }
       return data;
-    }
+    },
+    videos() { return videos; },
+    playlist() { return playlist; },
+    videosFor(sid) { return videos.filter((v) => (v.sections || []).includes(sid)); },
+    hasVideo(sid) { return videos.some((v) => v.youtube && (v.sections || []).includes(sid)); }
   };
+  let videos = [], playlist = '';
   window.Book = Book;
 })();

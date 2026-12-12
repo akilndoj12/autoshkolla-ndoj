@@ -72,7 +72,13 @@ docs/plani-vizual.png    – plani i faqes
 - [ ] Manualet për kategoritë C dhe D (nëse do të shtohen).
 - [ ] Adresa e saktë dhe koordinatat e Autoshkolla Ndoj.
 - [ ] Listimet e autoshkollave të tjera: mblidhen dhe verifikohen (Alfa/Beta janë shembuj).
-- [ ] Videot e leksioneve (lidhje YouTube nga Paneli Admin).
+- [ ] Videot e leksioneve: 50 video të planifikuara në `assets/book/videos.json` (shih më poshtë).
+
+## Videot e leksioneve
+`assets/book/videos.json` mban listën e 50 videove, të ndara sipas leksioneve të librit (`sections`).
+Kur publikon një video në YouTube, ngjit lidhjen te fusha `"youtube"` e videos përkatëse dhe bëj commit:
+video shfaqet vetë në krye të leksionit dhe leksioni merr shenjën ▶ te lista. Videot pa lidhje shfaqen si “së shpejti”.
+Lidhjen e playlist-ës së YouTube e vendos te `"playlist"`.
 
 ## Faza 2 – publikimi online
 - Backend (p.sh. Supabase): llogari të sigurta, të dhëna të përbashkëta për të gjithë nxënësit, admin i mbrojtur.

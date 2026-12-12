@@ -1,0 +1,423 @@
+{
+ "_shenim": "Videot e leksioneve. Kur publikon një video në YouTube, ngjit lidhjen te fusha \"youtube\" e videos përkatëse. Fusha \"sections\" tregon në cilat leksione të faqes shfaqet.",
+ "playlist": "",
+ "videos": [
+  {
+   "nr": 1,
+   "title": "Hyrje: tri rregullat bazë të sigurisë rrugore",
+   "sections": [
+    "1.0"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 2,
+   "title": "Këmbësorët, çiklistët dhe motoçiklistët",
+   "sections": [
+    "1.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 3,
+   "title": "Rruga, karrexhata, korsitë dhe klasifikimi i rrugëve",
+   "sections": [
+    "1.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 4,
+   "title": "Klasifikimi i mjeteve dhe kufijtë e shpejtësisë",
+   "sections": [
+    "1.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 5,
+   "title": "Si ndahen sinjalet · Sinjalet e rrezikut (pjesa 1)",
+   "sections": [
+    "2.0",
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 6,
+   "title": "Sinjalet e rrezikut (pjesa 2)",
+   "sections": [
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 7,
+   "title": "Sinjalet e ndalimit (pjesa 1): ndalimet e qarkullimit",
+   "sections": [
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 8,
+   "title": "Sinjalet e ndalimit (pjesa 2): fundi i ndalimeve, pushimi, qëndrimi dhe parkimi",
+   "sections": [
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 9,
+   "title": "Sinjalet e detyrimit",
+   "sections": [
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 10,
+   "title": "Sinjalet e përparësisë",
+   "sections": [
+    "2.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 11,
+   "title": "Vijat në rrugë: vijat gjatësore dhe korsitë",
+   "sections": [
+    "2.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 12,
+   "title": "Vijat tërthore, shkrimet në rrugë dhe pengesat",
+   "sections": [
+    "2.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 13,
+   "title": "Semaforët dhe sinjalet e policit të trafikut",
+   "sections": [
+    "2.3"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 14,
+   "title": "Sinjalet treguese (pjesa 1): paralajmërimi, drejtimi, itinerari",
+   "sections": [
+    "2.4"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 15,
+   "title": "Sinjalet treguese (pjesa 2): vendndodhja, korsitë, shërbimet",
+   "sections": [
+    "2.4"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 16,
+   "title": "Sinjalet e kantierit dhe sinjalet ndihmëse",
+   "sections": [
+    "2.5"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 17,
+   "title": "Panelet plotësuese",
+   "sections": [
+    "2.6"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 18,
+   "title": "Rreziku në trafik",
+   "sections": [
+    "3.0",
+    "3.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 19,
+   "title": "Hyrja në trafik, ndryshimi i korsisë, kthimet dhe rrethrrotullimi",
+   "sections": [
+    "3.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 20,
+   "title": "Ndryshimi i drejtimit, lëvizja mbrapsht dhe parakalimi",
+   "sections": [
+    "3.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 21,
+   "title": "Nisja, pozicioni në rrugë dhe sjellja në kryqëzime",
+   "sections": [
+    "3.3"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 22,
+   "title": "Mjetet e urgjencës, funeralet dhe kortezhet",
+   "sections": [
+    "3.3"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 23,
+   "title": "Pozicioni në karrexhatë pranë kryqëzimeve",
+   "sections": [
+    "4.0",
+    "4.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 24,
+   "title": "Rregullat e përparësisë në kryqëzime",
+   "sections": [
+    "4.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 25,
+   "title": "Shembuj të përparësisë (pjesa 1)",
+   "sections": [
+    "4.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 26,
+   "title": "Shembuj të përparësisë (pjesa 2)",
+   "sections": [
+    "4.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 27,
+   "title": "Zënia e karrexhatës dhe mjeti i ndaluar",
+   "sections": [
+    "5.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 28,
+   "title": "Autostrada dhe rrugët interurbane kryesore",
+   "sections": [
+    "5.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 29,
+   "title": "Udhëtarët, ngarkesa dhe panelet mbi mjete",
+   "sections": [
+    "5.3",
+    "5.4",
+    "5.5"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 30,
+   "title": "Tërheqja e mjeteve në avari dhe e rimorkiove",
+   "sections": [
+    "5.6",
+    "5.7"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 31,
+   "title": "Distanca e sigurisë dhe distanca e frenimit",
+   "sections": [
+    "6.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 32,
+   "title": "Natën, në mjegull, shi dhe borë",
+   "sections": [
+    "6.2",
+    "6.3"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 33,
+   "title": "Mjetet e mëdha dhe këndet e verbra",
+   "sections": [
+    "6.4",
+    "6.5"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 34,
+   "title": "Alkooli dhe drogat në timon",
+   "sections": [
+    "7.0",
+    "7.1",
+    "7.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 35,
+   "title": "Shpërqendrimi, lodhja dhe agresiviteti",
+   "sections": [
+    "7.3",
+    "7.4",
+    "7.5"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 36,
+   "title": "Rripi i sigurimit, karriget e fëmijëve dhe kaska",
+   "sections": [
+    "7.6"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 37,
+   "title": "Ndihma e parë",
+   "sections": [
+    "7.7"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 38,
+   "title": "Konsumi i karburantit dhe ndotja",
+   "sections": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 39,
+   "title": "Sistemet e pajimit",
+   "sections": [
+    "9.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 40,
+   "title": "Shasia, karroceria dhe motori",
+   "sections": [
+    "9.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 41,
+   "title": "Transmetimi, drejtimi dhe frenat",
+   "sections": [
+    "9.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 42,
+   "title": "Amortizimi, rrotat dhe gomat",
+   "sections": [
+    "9.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 43,
+   "title": "Dritat, sinjalet e drejtimit dhe boria",
+   "sections": [
+    "9.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 44,
+   "title": "Llambat spiune, impianti elektrik dhe rimorkiot",
+   "sections": [
+    "9.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 45,
+   "title": "Leja e drejtimit dhe kategoritë",
+   "sections": [
+    "10.1",
+    "10.2"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 46,
+   "title": "Dokumentet e mjetit dhe kontrolli teknik",
+   "sections": [
+    "10.3",
+    "10.4",
+    "10.5"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 47,
+   "title": "Kontrolli i policisë, shkeljet dhe sanksionet",
+   "sections": [
+    "10.6",
+    "10.7"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 48,
+   "title": "Përgjegjësia dhe sigurimi i detyrueshëm",
+   "sections": [
+    "10.8",
+    "10.9"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 49,
+   "title": "Pyetje të shpeshta: import, regjistrim, shitblerje",
+   "sections": [
+    "11.1"
+   ],
+   "youtube": ""
+  },
+  {
+   "nr": 50,
+   "title": "Si funksionon provimi teorik (bonus)",
+   "sections": [],
+   "youtube": ""
+  }
+ ]
+}
